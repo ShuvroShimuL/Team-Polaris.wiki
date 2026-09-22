@@ -1,1 +1,1 @@
-Welcome to the Team-Polaris wiki!
+Yet to decide
